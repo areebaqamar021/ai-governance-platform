@@ -141,6 +141,17 @@ with tabs[7]:
     st.subheader("What this means")
     for t in pakistan.TAKEAWAYS:
         st.markdown(f"- {t}")
+    st.subheader("Control by control: what does the National AI Policy 2025 say?")
+    st.caption("Paraphrased reading with the policy's own section numbers. It is a policy, not a law. "
+               "Check each row against the PDF.")
+    cm = pakistan.CONTROL_MAP
+    counts = {k: sum(v[0] == k for v in cm.values()) for k in (pakistan.STATED, pakistan.PARTLY, pakistan.NONE)}
+    m1, m2, m3 = st.columns(3)
+    m1.metric(pakistan.STATED, counts[pakistan.STATED]); m2.metric(pakistan.PARTLY, counts[pakistan.PARTLY])
+    m3.metric(pakistan.NONE, counts[pakistan.NONE])
+    st.dataframe([{"id": q[0], "control": q[2], "your rating": SCALE.get(ss.get(q[0]), "Not answered"),
+                   "Pakistan policy": cm[q[0]][0], "policy section": cm[q[0]][1], "what it says": cm[q[0]][2]}
+                  for q in QUESTIONS], hide_index=True, width="stretch")
     st.caption("Laws change quickly. Verify against current official sources before relying on this.")
     for title, url in pakistan.SOURCES:
         st.markdown(f"- [{title}]({url})")

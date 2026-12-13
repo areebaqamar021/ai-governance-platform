@@ -30,3 +30,44 @@ SOURCES = [
     ("Digital Rights Foundation analysis of the policy", "https://digitalrightsfoundation.pk/wp-content/uploads/2026/05/DRF-Analyses-Pakistans-National-AI-Policy-2025.pdf"),
     ("Dawn: Governance, protecting Pakistan's personal data", "https://www.dawn.com/news/2016342/governance-protecting-pakistans-personal-data"),
 ]
+
+# Control-by-control reading of Pakistan's National AI Policy 2025 (paraphrased; section numbers are
+# the policy's own). The policy is not a statute; its own action matrix (item 15) says there is
+# currently "no provision for AI regulation". Verify each row against the PDF.
+STATED, PARTLY, NONE = "Stated in policy", "Partly covered", "Not addressed"
+CONTROL_MAP = {
+    "G1": (PARTLY, "Implementation mechanism; 3.2(e); Action Matrix 15",
+           "Creates a national AI Council and plans an AI Directorate and algorithmic accountability framework. No duty on organisations to name an owner per system."),
+    "G2": (STATED, "2.1, 2.2",
+           "National training targets including AI ethics, and training of all public servants on AI and data protection by 2027. No obligation on private deployers."),
+    "G3": (PARTLY, "3.6, 4.1",
+           "Plans governance and compliance audits for open-source AI in data-sensitive organisations, and a ranking system to evaluate AI solutions. No vendor due-diligence duty."),
+    "G4": (NONE, "-", "Nothing found on escalation, rollback or retiring systems."),
+    "M1": (PARTLY, "3.2(b)",
+           "Disclosure of AI use and a public register of public-sector AI systems. Purpose and limits documentation is not required."),
+    "M2": (STATED, "3.2(c)",
+           "States that lifecycle evaluations and impact assessments will be mandated for high-impact AI. The text I read does not define 'high-impact'."),
+    "M3": (PARTLY, "1.5, 5.2, 3.5, 3.7",
+           "Data standards, quality assurance, centralised datasets, and licensed datasets for generative AI. Consent and provenance rules are left to the draft data protection law."),
+    "M4": (PARTLY, "Foreword; 2.3; 6.5",
+           "Says it links with the draft Personal Data Protection Act, and aims to align regulation and IP law with international practice."),
+    "ME1": (PARTLY, "3.8, 4.1",
+            "Regulatory sandboxes and a ranking system for AI solutions. No required performance metrics or testing."),
+    "ME2": (PARTLY, "Ethical objectives (a); 2.1.3(a)",
+            "Fairness is a stated objective, and gender bias in AI is singled out. No requirement to test for bias."),
+    "ME3": (STATED, "3.1, 3.5",
+            "Security guidelines across the lifecycle, a stated mandate to prevent harms and vulnerabilities, and regular security audits. Strongest area."),
+    "ME4": (PARTLY, "3.2(b), 3.2(e)",
+            "Transparency, disclosure and a framework for third-party auditing of AI decisions. No individual right to an explanation."),
+    "MA1": (PARTLY, "3.2(c), 3.2(d)",
+            "Evaluations for emerging risks and regular audits. No risk management system required."),
+    "MA2": (STATED, "3.2(a)",
+            "Human oversight mechanisms for critical AI operations, particularly high-risk scenarios."),
+    "MA3": (PARTLY, "3.1(b), 3.2(d)",
+            "Real-time threat monitoring and regular audits. No duty to monitor deployed models for drift or misuse."),
+    "MA4": (PARTLY, "3.2(e)",
+            "Auditing and redress for unwarranted outcomes. No duty to report incidents."),
+}
+TAKEAWAYS.append("The policy names many EU-style controls as intentions, but it is not enforceable. Its own action "
+                 "matrix says there is currently no provision for AI regulation, and it plans an AI Directorate "
+                 "under the data protection commission, which depends on the data protection bill passing.")
