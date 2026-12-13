@@ -23,3 +23,9 @@ def test_incident_controls_are_valid_and_sorted():
 
 def test_pakistan_rows():
     assert len(pakistan.ROWS) >= 5 and all(len(r) == 3 for r in pakistan.ROWS)
+
+
+def test_control_map_complete():
+    assert set(pakistan.CONTROL_MAP) == IDS
+    ok = {pakistan.STATED, pakistan.PARTLY, pakistan.NONE}
+    assert all(v[0] in ok and v[2] for v in pakistan.CONTROL_MAP.values())
