@@ -1,0 +1,587 @@
+[
+ {
+  "id": "AIA-A6-A3-4",
+  "framework": "EU AI Act",
+  "requirement": "Classification: employment/recruitment use case (Annex III point 4)",
+  "binding": true,
+  "requires": [
+   "eu",
+   "industry:recruitment"
+  ],
+  "requires_any": [],
+  "characteristic": "AI used to filter, rank or evaluate job applicants",
+  "risk_category": "Societal impact",
+  "control": "Document the intended purpose and run a classification assessment; record any Art. 6(3) derogation reasoning",
+  "evidence": [
+   "Classification memo",
+   "Intended-purpose statement"
+  ],
+  "source": "Reg. 2024/1689 Art. 6(2), Annex III(4)(a)",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2024/1689 (OJ 12 Jul 2024)",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": "Indicative screening only; legal classification needs qualified review."
+ },
+ {
+  "id": "AIA-A6-A3-5b",
+  "framework": "EU AI Act",
+  "requirement": "Classification: creditworthiness evaluation (Annex III point 5(b))",
+  "binding": true,
+  "requires": [
+   "eu",
+   "industry:finance"
+  ],
+  "requires_any": [],
+  "characteristic": "AI used to evaluate creditworthiness of natural persons",
+  "risk_category": "Societal impact",
+  "control": "Document the intended purpose and run a classification assessment",
+  "evidence": [
+   "Classification memo",
+   "Intended-purpose statement"
+  ],
+  "source": "Reg. 2024/1689 Art. 6(2), Annex III(5)(b)",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2024/1689 (OJ 12 Jul 2024)",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": "Indicative screening only; legal classification needs qualified review."
+ },
+ {
+  "id": "AIA-A9",
+  "framework": "EU AI Act",
+  "requirement": "Risk management system",
+  "binding": true,
+  "requires": [
+   "eu",
+   "high_risk_candidate"
+  ],
+  "requires_any": [],
+  "characteristic": "High-risk candidate system",
+  "risk_category": "Accountability",
+  "control": "Maintain a documented, iterative risk management process across the lifecycle",
+  "evidence": [
+   "Risk management procedure",
+   "Risk register",
+   "Review records"
+  ],
+  "source": "Reg. 2024/1689 Art. 9",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2024/1689 (OJ 12 Jul 2024)",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "AIA-A10",
+  "framework": "EU AI Act",
+  "requirement": "Data and data governance (incl. bias examination)",
+  "binding": true,
+  "requires": [
+   "eu",
+   "high_risk_candidate"
+  ],
+  "requires_any": [],
+  "characteristic": "Training/validation data used for decisions",
+  "risk_category": "Data quality",
+  "control": "Document data provenance, representativeness and bias examination of datasets",
+  "evidence": [
+   "Dataset datasheet",
+   "Bias examination report"
+  ],
+  "source": "Reg. 2024/1689 Art. 10",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2024/1689 (OJ 12 Jul 2024)",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "AIA-A11-12",
+  "framework": "EU AI Act",
+  "requirement": "Technical documentation and record-keeping",
+  "binding": true,
+  "requires": [
+   "eu",
+   "high_risk_candidate"
+  ],
+  "requires_any": [],
+  "characteristic": "Need for traceability of system behaviour",
+  "risk_category": "Accountability",
+  "control": "Maintain technical documentation and automatic event logging",
+  "evidence": [
+   "Technical documentation",
+   "Log retention policy",
+   "Sample logs"
+  ],
+  "source": "Reg. 2024/1689 Arts. 11-12",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2024/1689 (OJ 12 Jul 2024)",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "AIA-A13",
+  "framework": "EU AI Act",
+  "requirement": "Transparency and information to deployers",
+  "binding": true,
+  "requires": [
+   "eu",
+   "high_risk_candidate"
+  ],
+  "requires_any": [],
+  "characteristic": "Deployers must understand outputs",
+  "risk_category": "Transparency and explainability",
+  "control": "Provide instructions for use describing capabilities, limits and accuracy",
+  "evidence": [
+   "Instructions for use",
+   "Model card"
+  ],
+  "source": "Reg. 2024/1689 Art. 13",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2024/1689 (OJ 12 Jul 2024)",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "AIA-A14",
+  "framework": "EU AI Act",
+  "requirement": "Human oversight",
+  "binding": true,
+  "requires": [
+   "eu",
+   "high_risk_candidate"
+  ],
+  "requires_any": [],
+  "characteristic": "Degree of automation in decisions",
+  "risk_category": "Human oversight",
+  "control": "Assign competent reviewers, define override/stop procedures, prevent automation bias",
+  "evidence": [
+   "Human review policy",
+   "Reviewer assignment",
+   "Escalation procedure",
+   "Review records"
+  ],
+  "source": "Reg. 2024/1689 Art. 14",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2024/1689 (OJ 12 Jul 2024)",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "AIA-A15",
+  "framework": "EU AI Act",
+  "requirement": "Accuracy, robustness and cybersecurity",
+  "binding": true,
+  "requires": [
+   "eu",
+   "high_risk_candidate"
+  ],
+  "requires_any": [],
+  "characteristic": "Model performance and attack surface",
+  "risk_category": "Security and robustness",
+  "control": "Define accuracy metrics, robustness testing and security controls",
+  "evidence": [
+   "Test report",
+   "Security assessment"
+  ],
+  "source": "Reg. 2024/1689 Art. 15",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2024/1689 (OJ 12 Jul 2024)",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "AIA-A26",
+  "framework": "EU AI Act",
+  "requirement": "Deployer obligations (use per instructions, monitoring, oversight assignment)",
+  "binding": true,
+  "requires": [
+   "eu",
+   "high_risk_candidate"
+  ],
+  "requires_any": [],
+  "characteristic": "Organisation deploys the system",
+  "risk_category": "Accountability",
+  "control": "Assign oversight to trained staff, monitor operation, keep logs, inform affected workers where required",
+  "evidence": [
+   "Deployment procedure",
+   "Training records",
+   "Monitoring reports"
+  ],
+  "source": "Reg. 2024/1689 Art. 26",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2024/1689 (OJ 12 Jul 2024)",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "AIA-A27",
+  "framework": "EU AI Act",
+  "requirement": "Fundamental rights impact assessment (certain deployers)",
+  "binding": true,
+  "requires": [
+   "eu",
+   "industry:finance"
+  ],
+  "requires_any": [],
+  "characteristic": "Creditworthiness deployment",
+  "risk_category": "Fairness and discrimination",
+  "control": "Conduct and document a FRIA before first use where Art. 27 applies",
+  "evidence": [
+   "FRIA report"
+  ],
+  "source": "Reg. 2024/1689 Art. 27",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2024/1689 (OJ 12 Jul 2024)",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": "Scope depends on deployer type; verify applicability."
+ },
+ {
+  "id": "AIA-A4",
+  "framework": "EU AI Act",
+  "requirement": "AI literacy",
+  "binding": true,
+  "requires": [
+   "eu"
+  ],
+  "requires_any": [],
+  "characteristic": "Staff operating or using the AI system",
+  "risk_category": "Accountability",
+  "control": "Provide AI literacy measures proportionate to staff roles",
+  "evidence": [
+   "Training materials",
+   "Attendance records"
+  ],
+  "source": "Reg. 2024/1689 Art. 4",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2024/1689 (OJ 12 Jul 2024)",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "AIA-A5",
+  "framework": "EU AI Act",
+  "requirement": "Prohibited practices screening (manipulative techniques)",
+  "binding": true,
+  "requires": [
+   "eu",
+   "industry:fashion"
+  ],
+  "requires_any": [],
+  "characteristic": "Personalised recommendations influencing behaviour",
+  "risk_category": "Societal impact",
+  "control": "Screen personalisation features for manipulative or exploitative design",
+  "evidence": [
+   "Design review record"
+  ],
+  "source": "Reg. 2024/1689 Art. 5(1)(a)-(b)",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2024/1689 (OJ 12 Jul 2024)",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": "Screening check; typical recommenders are unlikely to meet the threshold."
+ },
+ {
+  "id": "GDPR-5-1a",
+  "framework": "GDPR",
+  "requirement": "Lawfulness, fairness and transparency",
+  "binding": true,
+  "requires": [
+   "eu",
+   "personal_data"
+  ],
+  "requires_any": [],
+  "characteristic": "Processes personal data",
+  "risk_category": "Privacy and data protection",
+  "control": "Identify a lawful basis and publish a clear privacy notice",
+  "evidence": [
+   "Record of lawful basis",
+   "Privacy notice"
+  ],
+  "source": "GDPR Art. 5(1)(a), Art. 6",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2016/679",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "GDPR-5-1b",
+  "framework": "GDPR",
+  "requirement": "Purpose limitation",
+  "binding": true,
+  "requires": [
+   "eu",
+   "personal_data"
+  ],
+  "requires_any": [],
+  "characteristic": "Data reused for model training/personalisation",
+  "risk_category": "Privacy and data protection",
+  "control": "Document purposes and assess compatibility of any secondary use",
+  "evidence": [
+   "Purpose register",
+   "Compatibility assessment"
+  ],
+  "source": "GDPR Art. 5(1)(b)",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2016/679",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "GDPR-5-1c",
+  "framework": "GDPR",
+  "requirement": "Data minimisation",
+  "binding": true,
+  "requires": [
+   "eu",
+   "personal_data"
+  ],
+  "requires_any": [],
+  "characteristic": "Features/attributes collected for the model",
+  "risk_category": "Privacy and data protection",
+  "control": "Review each input feature for necessity; remove unnecessary attributes",
+  "evidence": [
+   "Feature necessity review"
+  ],
+  "source": "GDPR Art. 5(1)(c)",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2016/679",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "GDPR-5-1d",
+  "framework": "GDPR",
+  "requirement": "Accuracy",
+  "binding": true,
+  "requires": [
+   "eu",
+   "personal_data"
+  ],
+  "requires_any": [],
+  "characteristic": "Data quality affecting individuals",
+  "risk_category": "Data quality",
+  "control": "Define data-quality checks and correction procedures",
+  "evidence": [
+   "Data quality report"
+  ],
+  "source": "GDPR Art. 5(1)(d)",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2016/679",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "GDPR-13-15",
+  "framework": "GDPR",
+  "requirement": "Information and access rights",
+  "binding": true,
+  "requires": [
+   "eu",
+   "personal_data"
+  ],
+  "requires_any": [],
+  "characteristic": "Individuals may ask what is processed",
+  "risk_category": "Transparency and explainability",
+  "control": "Provide procedures to answer information/access requests",
+  "evidence": [
+   "DSAR procedure",
+   "Response log"
+  ],
+  "source": "GDPR Arts. 13-15",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2016/679",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "GDPR-22",
+  "framework": "GDPR",
+  "requirement": "Automated individual decision-making",
+  "binding": true,
+  "requires": [
+   "eu",
+   "personal_data",
+   "solely_automated",
+   "high_risk_candidate"
+  ],
+  "requires_any": [],
+  "characteristic": "Decisions with significant effects made without human involvement",
+  "risk_category": "Human oversight",
+  "control": "Provide meaningful human intervention, ability to contest, and explanation",
+  "evidence": [
+   "Human review procedure",
+   "Appeal process"
+  ],
+  "source": "GDPR Art. 22",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2016/679",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": "Applies to solely automated decisions with legal or similarly significant effects."
+ },
+ {
+  "id": "GDPR-21",
+  "framework": "GDPR",
+  "requirement": "Right to object to profiling for direct marketing",
+  "binding": true,
+  "requires": [
+   "eu",
+   "profiling",
+   "industry:fashion"
+  ],
+  "requires_any": [],
+  "characteristic": "Marketing personalisation",
+  "risk_category": "Privacy and data protection",
+  "control": "Offer an easy opt-out of profiling for marketing",
+  "evidence": [
+   "Opt-out mechanism",
+   "Preference centre screenshots"
+  ],
+  "source": "GDPR Art. 21(2)-(3)",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2016/679",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "GDPR-25",
+  "framework": "GDPR",
+  "requirement": "Data protection by design and by default",
+  "binding": true,
+  "requires": [
+   "eu",
+   "personal_data"
+  ],
+  "requires_any": [],
+  "characteristic": "System design choices",
+  "risk_category": "Privacy and data protection",
+  "control": "Embed privacy defaults in system design",
+  "evidence": [
+   "Design review record"
+  ],
+  "source": "GDPR Art. 25",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2016/679",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "GDPR-35",
+  "framework": "GDPR",
+  "requirement": "Data protection impact assessment",
+  "binding": true,
+  "requires": [
+   "eu",
+   "personal_data"
+  ],
+  "requires_any": [
+   "profiling",
+   "high_risk_candidate"
+  ],
+  "characteristic": "Profiling / high-impact processing",
+  "risk_category": "Privacy and data protection",
+  "control": "Carry out a DPIA where processing is likely to result in high risk",
+  "evidence": [
+   "DPIA report"
+  ],
+  "source": "GDPR Art. 35",
+  "jurisdiction": "EU",
+  "version": "Regulation (EU) 2016/679",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "NIST-GOVERN",
+  "framework": "NIST AI RMF",
+  "requirement": "GOVERN: policies, accountability and culture for AI risk",
+  "binding": false,
+  "requires": [],
+  "requires_any": [],
+  "characteristic": "Organisation-wide AI risk governance",
+  "risk_category": "Accountability",
+  "control": "Establish AI risk policies, roles and oversight",
+  "evidence": [
+   "AI policy",
+   "RACI matrix"
+  ],
+  "source": "NIST AI 100-1, GOVERN function",
+  "jurisdiction": "Global (voluntary)",
+  "version": "AI RMF 1.0 (NIST AI 100-1, Jan 2023)",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "NIST-MAP",
+  "framework": "NIST AI RMF",
+  "requirement": "MAP: context and risk identification",
+  "binding": false,
+  "requires": [],
+  "requires_any": [],
+  "characteristic": "Intended purpose and affected people",
+  "risk_category": "Societal impact",
+  "control": "Document context, stakeholders and potential impacts",
+  "evidence": [
+   "Context description",
+   "Stakeholder analysis"
+  ],
+  "source": "NIST AI 100-1, MAP function",
+  "jurisdiction": "Global (voluntary)",
+  "version": "AI RMF 1.0 (NIST AI 100-1, Jan 2023)",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "NIST-MEASURE-2.11",
+  "framework": "NIST AI RMF",
+  "requirement": "MEASURE: fairness and bias evaluated and documented",
+  "binding": false,
+  "requires": [],
+  "requires_any": [],
+  "characteristic": "Group-level model behaviour",
+  "risk_category": "Fairness and discrimination",
+  "control": "Evaluate and document fairness/bias results using appropriate metrics",
+  "evidence": [
+   "Fairness evaluation report"
+  ],
+  "source": "NIST AI 100-1, MEASURE 2.11",
+  "jurisdiction": "Global (voluntary)",
+  "version": "AI RMF 1.0 (NIST AI 100-1, Jan 2023)",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "NIST-MEASURE-2.9",
+  "framework": "NIST AI RMF",
+  "requirement": "MEASURE: explainability and interpretability",
+  "binding": false,
+  "requires": [],
+  "requires_any": [],
+  "characteristic": "Understanding of model outputs",
+  "risk_category": "Transparency and explainability",
+  "control": "Evaluate and document model explainability",
+  "evidence": [
+   "Explainability report"
+  ],
+  "source": "NIST AI 100-1, MEASURE 2.9",
+  "jurisdiction": "Global (voluntary)",
+  "version": "AI RMF 1.0 (NIST AI 100-1, Jan 2023)",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ },
+ {
+  "id": "NIST-MANAGE",
+  "framework": "NIST AI RMF",
+  "requirement": "MANAGE: prioritise, respond to and monitor risks",
+  "binding": false,
+  "requires": [],
+  "requires_any": [],
+  "characteristic": "Ongoing operation",
+  "risk_category": "Accountability",
+  "control": "Prioritise risks, plan responses and monitor post-deployment",
+  "evidence": [
+   "Risk treatment plan",
+   "Monitoring report"
+  ],
+  "source": "NIST AI 100-1, MANAGE function",
+  "jurisdiction": "Global (voluntary)",
+  "version": "AI RMF 1.0 (NIST AI 100-1, Jan 2023)",
+  "verification_status": "UNVERIFIED - check against official text",
+  "note": ""
+ }
+]

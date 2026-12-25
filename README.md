@@ -1,23 +1,24 @@
-# AI Governance Assessment Platform
-Streamlit app that screens an AI system against EU AI Act risk tiers, scores governance
-maturity across the NIST AI RMF functions, and tracks assessments over time.
+# AI Governance Platform
 
-## Features
-- Risk tiering (Unacceptable / High / Limited / Minimal) with headline obligations per tier
-- 16-question maturity assessment; every question cites EU AI Act articles and NIST AI RMF categories
-- Prioritised gap list with suggested actions and legal sources
-- Evidence check: upload a document and compare it with your self-ratings
-- Incident lessons: real AI failures mapped to the controls that would have helped
-- Pakistan lens: EU AI Act vs Pakistan's current position, with sources
-- Markdown report export
-- SQLite register of saved assessments, portfolio view and per-system trend
+One Streamlit app, two parts. Educational/research tool, not legal advice.
+
+**Part A: Governance assessment** (`views/assessment.py`): EU AI Act style risk-tier screening, 16-question NIST AI RMF
+maturity assessment with prioritised gaps, evidence check on uploaded documents, incident lessons, Pakistan lens
+(EU AI Act vs National AI Policy 2025), markdown report, SQLite register of assessments.
+
+**Part B: AegisAI** (`pages/`, `core/`, `database/`): system registry, likelihood × impact risk engine, regulatory mapping
+(EU AI Act, GDPR, NIST AI RMF) with sources, evidence manager (Regulation → Requirement → Risk → Control → Evidence →
+Review), fairness and explainability lab, change simulator, PDF/CSV reports.
 
 ## Run
     pip install -r requirements.txt
     streamlit run app.py
-    pip install pytest && pytest tests
+    pytest
+
+Optional: `pip install shap` for SHAP explanations; place `UCI_Credit_Card.csv` in `data/finance/` to use the real
+credit dataset (otherwise a labelled synthetic stand-in is used).
 
 ## Limits
-Educational screening tool, not legal advice. Tier thresholds are simplified heuristics.
-Article references should be checked against the official EU AI Act and NIST AI RMF texts.
-On Streamlit Community Cloud the SQLite file is not permanent; use a hosted DB for persistence.
+Scores are illustrative. Regulatory mappings in `data/regulatory/mappings.json` and article references in
+`questions.py` / `pakistan.py` must be checked against the official texts (see `research/`). Demo datasets are
+synthetic. On Streamlit Community Cloud the SQLite files are not permanent.

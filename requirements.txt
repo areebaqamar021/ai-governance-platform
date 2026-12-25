@@ -1,4 +1,9 @@
 streamlit
 plotly
 pandas
+numpy
 pypdf
+scikit-learn
+fairlearn
+reportlab
+# optional (heavy install, app falls back to linear contributions without it): shap

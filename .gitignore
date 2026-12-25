@@ -1,3 +1,5 @@
 assessments.db
+aegis.db
 __pycache__/
 .pytest_cache/
+.venv/
